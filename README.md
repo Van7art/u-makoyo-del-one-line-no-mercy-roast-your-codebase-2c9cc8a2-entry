@@ -8,6 +8,8 @@ A one-line roast of a messy codebase for make.fun's "One Line, No Mercy: Roast Y
 
 > The 2,000-line utils.js does everything except the one thing its name promises: being useful.
 
+Before writing, `main.ts` validates the entry against the judge's gates — 1–180 characters, non-blank, and exactly one line — and refuses to write an invalid entry rather than ship one the judge never sees.
+
 Three lines were written and scored against the judge's brief (specific mess, sharp turn, real flaw, every word working, clean read); this one won because its target is exact — a 2,000-line `utils.js` is a mess every developer recognises instantly — and its turn is sharp: it does everything except the one thing its name promises, with the final beat, "being useful", as the laugh itself.
 
 ## Run it

@@ -58,5 +58,11 @@ if (ROAST.length < 1 || ROAST.length > 180 || ROAST.trim().length === 0) {
   );
 }
 
+// Guard the one-line rule as well as the length gate: the entry must be
+// exactly one line, so refuse to write if it ever contains a newline.
+if (/[\r\n]/.test(ROAST)) {
+  throw new Error("roast fails the gate: entry must be a single line");
+}
+
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ROAST, "utf8");
